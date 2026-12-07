@@ -14,13 +14,16 @@
         <div id="Navbar" Class="NavSection">
             <a href="#hero">main();</a>
             <a href="#ÜberMich">ueberMich();</a>
+            <a href="#certificates">auszugZertifikat(String wbh);</a>
+            <a href="#morecertificates">weitereZertifikate();</a>
+            <a href="#projects">praxisprojekteAndCodeRepositories();</a>
             <a href="#Hardskills">hardskills();</a>
             <a href="#Softskills">softskills();</a>
             <a href="#Module">module();</a>
             <a href="#Kontakt">kontakt();</a>
         </div> 
         <div id="hero" class="Sectionbase" style="display: flex; height: 50rem;">  
-            <div id="header_code" class="code-container code-body" style="width: inherit;">                
+            <div id="header_code" class="code-container code-body" style="width: 50%">                
             </div>            
             <div class="pixel-image"></div>
         </div> 
@@ -35,7 +38,7 @@
         <section id="certificates" class="Sectionbase certificates-section">
             <div id="cert_code" class="code-container code-body">
                 </div>
-            <h2>Auszug Zertifikat (WBH)</h2>
+            <h1>auszugZertifikat(String wbh)</h1>
             
             <div class="certificate-container">
             <div class="certificate-card" onclick="openLightbox('/Images/PSEZertifikatFront.jpg')">
@@ -48,7 +51,7 @@
             <div class="certificate-card" onclick="openLightbox('/Images/PSEZertifikatBack.jpg')">
                 <img src="/Images/PSEZertifikatBack.jpg" alt="PSE Zertifikat Rückseite mit Noten" class="cert-image">
                 <div class="cert-overlay">
-                <span>🔍 Notenübersicht vergrößern</span>
+                <span>🔍 Klicken zum Vergrößern</span>
                 </div>
             </div>
             </div>
@@ -58,10 +61,10 @@
             </div>
         </section>
         
-        <section id="certificates" class="Sectionbase certificates-section">
+        <section id="morecertificates" class="Sectionbase certificates-section">
             <div id="cert_code" class="code-container code-body">
                 </div>
-            <h2>Weitere Zertifikate</h2>
+            <h1>weitereZertifikate()</h1>
             
             <div class="certificate-container">
                 <div class="certificate-card" onclick="openLightbox('/Images/CS.jpg')">
@@ -74,7 +77,7 @@
                 <div class="certificate-card" onclick="openLightbox('/Images/HTMLCSS.jpg')">
                     <img src="/Images/HTMLCSS.jpg" alt="Certification Image" class="cert-image">
                     <div class="cert-overlay">
-                    <span>🔍 Notenübersicht vergrößern</span>
+                    <span>🔍 Klicken zum Vergrößern</span>
                     </div>
                 </div>
 
@@ -82,7 +85,7 @@
                 <div class="certificate-card" onclick="openLightbox('/Images/JavaScript.jpg')">
                     <img src="/Images/JavaScript.jpg" alt="Certification Image" class="cert-image">
                     <div class="cert-overlay">
-                    <span>🔍 Notenübersicht vergrößern</span>
+                    <span>🔍 Klicken zum Vergrößern</span>
                     </div>
                 </div>
             </div>
@@ -95,16 +98,36 @@
         <section id="projects" class="Sectionbase projects-section">
             <div id="projects_code" class="code-container code-body"></div>
             
-            <h2>Praxisprojekte & Code-Repositories</h2>
+            <h1>praxisprojekteAndCodeRepositories()</h1>
 
             <div class="projects-grid">
                 <div class="project-card">
                 <div class="project-header">
-                    <h3>Fullstack Web-Applikation</h3>
+                    <h3>JobForge – KI-gestützter Bewerbungs- & Anschreiben-Generator</h3>
                 </div>
                 <p class="project-desc">
-                    Aktuelles Praxisprojekt: REST-Backend mit Spring Boot & Hibernate, dynamisches React-Frontend, MySQL-Anbindung und Containerisierung über Docker.
-                </p>
+                    Entwicklung einer Fullstack-Webanwendung zur automatisierten Erstellung personalisierter Bewerbungsanschreiben auf Basis hochgeladener Dokumente (Lebenslauf, Zeugnisse, Stil-Vorlagen) und Stellenausschreibungen.                </p>
+                <div class="project-tags">
+                    <span>Java</span>
+                    <span>Spring Boot</span>
+                    <span>React</span>
+                    <span>MySQL</span>
+                    <span>Docker</span>
+                </div>
+                <a href="https://github.com/Moragba/jobforge" target="_blank" rel="noopener noreferrer" class="github-btn">
+                    <svg class="github-icon" viewBox="0 0 24 24" width="18" height="18">
+                    <path fill="currentColor" d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                    </svg>
+                    GitHub Repository ansehen
+                </a>
+                </div>
+
+                <div class="project-card">
+                <div class="project-header">
+                    <h3>Auspo – Fullstack Web-Applikation</h3>
+                </div>
+                <p class="project-desc">
+                    Moderne Full-Stack-Webanwendung auf Basis einer entkoppelten Client-Server-Architektur. Das System kombiniert ein performantes REST-Backend (Spring Boot, Hibernate, MySQL) mit einem dynamischen React-Frontend. Die gesamte Infrastruktur ist für eine konsistente Bereitstellung und Skalierbarkeit vollständig über Docker containerisiert.                </p>
                 <div class="project-tags">
                     <span>Java</span>
                     <span>Spring Boot</span>
@@ -122,7 +145,7 @@
 
                 <div class="project-card">
                 <div class="project-header">
-                    <h3>Developer Portfolio-Website</h3>
+                    <h3>Portfolio-Website</h3>
                 </div>
                 <p class="project-desc">
                     Diese Website selbst: Eigenständig entwickeltes Portfolio im IDE- / Java-Code-Style mit dynamischem Typing-Effekt, Canvas-Interaktionen und Custom Lightbox.
@@ -168,26 +191,25 @@
         <div id="Kontakt" class=" Sectionbase">
             <h1>kontakt();</h1>
             <div id="contact_code" class="code-container code-body"></div>
-
-            <div class="Sectionbase" style="height: fit-content;">
-
+            
             <div class="footergrid">
-                <div class="footeritem"></div>
-                <div class="footeritem"></div>
-                <div class="footeritem">
-                    <a href="/Impressum.html">Impressum</a><br>
-                    <a href="/Datenschutz.html">Datenschutz</a><br>
-                    <a href="#" onclick=klaro.show(); return false>Cookie-Einstellungen</a><br>
-                    <code class="easteregg" style="color: #1e1e1e;">
-                        System.out.println("Wake up Neo..");
-                    </code>
-                </div>
-                
-
-            </div>
-            
-            
+            <div class="footeritem"></div>
+            <div class="footeritem"></div>
+            <div class="footeritem">
+                <a href="/Impressum.html">Impressum</a><br>
+                <a href="/Datenschutz.html">Datenschutz</a><br>
+                <a href="#" onclick=klaro.show(); return false>Cookie-Einstellungen</a><br>
+                <code class="easteregg" style="color: #1e1e1e;">
+                    System.out.println("Wake up Neo..");
+                </code>
+            </div> 
         </div>
+
+
+        </div>
+        
+
+        
     
 </body>
 <!-- 
@@ -197,8 +219,8 @@
 
 // TODO: Check if someone is following the rabbit 
 // TODO: Find the Answer. Is the cake a lie? 
-// TODO: Make sure to get hired – it is inevitable.
-// TODO: delete open TODO's 
+// TODO: Make sure to get hired.
+// TODO: delete TODO's 
 -->
 <script src="/Scripts/main.js"></script>
 </html>

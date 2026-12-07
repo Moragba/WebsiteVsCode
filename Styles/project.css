@@ -1,10 +1,8 @@
 .projects-grid {
   display: flex;
   gap: 25px;
-  justify-content: center;
   flex-wrap: wrap;
   margin-top: 20px;
-  width: 60%;
 }
 
 .project-card {
@@ -12,7 +10,7 @@
   border: 1px solid #333;
   border-radius: 8px;
   padding: 20px;
-  width: 320px;
+  width: 280px;
   max-width: 100%;
   display: flex;
   flex-direction: column;
